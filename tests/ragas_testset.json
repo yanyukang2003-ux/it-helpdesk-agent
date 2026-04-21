@@ -1,0 +1,205 @@
+{
+  "generated_at": "2026-04-09T23:09:43.320591",
+  "cases": [
+    {
+      "question": "企业邮箱的服务提供商是什么？",
+      "ground_truth": "Microsoft 365",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "企业邮箱的总容量是多少？",
+      "ground_truth": "50GB",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "首次登录邮箱时，用户需要在浏览器中访问哪个网址？",
+      "ground_truth": "https://outlook.office.com",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如果用户忘记了初始密码，该如何找回？",
+      "ground_truth": "初始密码由 IT 发送到用户手机",
+      "evolution_type": "scenario"
+    },
+    {
+      "question": "在设置新密码时，密码的要求有哪些？",
+      "ground_truth": "至少 12 位，包含大写字母、小写字母、数字和特殊字符，不能与最近 5 次密码相同",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如何在 iPhone 上配置企业邮箱？",
+      "ground_truth": "下载 Microsoft Outlook App，输入公司邮箱地址，输入密码并完成 MFA 验证，授权完成后即可使用",
+      "evolution_type": "cross"
+    },
+    {
+      "question": "企业邮箱的单封邮件附件限制为多少？",
+      "ground_truth": "50MB",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "用户在设置 MFA 二次验证时，推荐使用什么工具？",
+      "ground_truth": "Microsoft Authenticator App",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如何重置忘记的邮箱密码？",
+      "ground_truth": "方法一: 访问 https://passwordreset.company.com 自助重置; 方法二: 联系 IT 帮助台，提供工号进行人工重置",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "忘记邮箱密码后，临时密码的有效期是多少？",
+      "ground_truth": "重置后临时密码有效期 24 小时",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如果无法发送大附件，我该怎么办？",
+      "ground_truth": "大文件请使用 OneDrive 共享链接",
+      "evolution_type": "scenario"
+    },
+    {
+      "question": "在 Outlook 中如何上传文件到 OneDrive？",
+      "ground_truth": "操作方法: 在 Outlook 中点击'附件' → '浏览此电脑' → 上传到 OneDrive → 自动生成共享链接",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如果我收不到外部邮件，第一步应该检查什么？",
+      "ground_truth": "检查垃圾邮件文件夹",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "持续收不到外部邮件应该如何处理？",
+      "ground_truth": "如持续收不到，请提交工单由 IT 检查邮件网关",
+      "evolution_type": "scenario"
+    },
+    {
+      "question": "外部发件人被加入黑名单会有什么影响？",
+      "ground_truth": "确认发件人是否被加入了黑名单",
+      "evolution_type": "cross"
+    },
+    {
+      "question": "一个邮件的附件最大限制是多少？",
+      "ground_truth": "单封邮件附件限制为 50MB",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "公司 VPN 的主要用途是什么？",
+      "ground_truth": "公司 VPN用于在外部网络环境下安全访问公司内部资源，包括内网系统、文件服务器和开发环境。",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "在 Windows 系统上如何安装 GlobalProtect 客户端？",
+      "ground_truth": "1. 访问 IT 自服务门户: https://it.company.com/vpn 2. 下载 GlobalProtect 客户端（Windows 版） 3. 双击安装包，按提示完成安装 4. 安装完成后重启电脑",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如果我在 macOS 系统上想安装 VPN 客户端，我该怎么做？",
+      "ground_truth": "1. 打开 App Store，搜索 'GlobalProtect' 2. 点击'获取'下载安装 3. 或者访问 IT 自服务门户下载 dmg 安装包",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "连接 VPN 时需要输入哪些信息？",
+      "ground_truth": "在服务器地址栏输入: vpn.company.com，然后输入你的公司邮箱账号和密码。",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如果我无法连接到 VPN，我该怎么办？",
+      "ground_truth": "请检查输入的服务器地址是否正确，确保你的公司邮箱账号和密码是正确的，并完成手机上的二次验证（MFA）。",
+      "evolution_type": "scenario"
+    },
+    {
+      "question": "如何判断我是否成功连接到 VPN？",
+      "ground_truth": "连接成功后，任务栏会显示绿色盾牌图标。",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "安装完成 GlobalProtect 客户端后，我需要做什么？",
+      "ground_truth": "安装完成后重启电脑。",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "在连接 VPN 的过程中，二次验证（MFA）是什么？",
+      "ground_truth": "二次验证（MFA）是指在输入公司邮箱账号和密码后，完成手机上的额外验证步骤，以增强安全性。",
+      "evolution_type": "cross"
+    },
+    {
+      "question": "VPN 连接失败时应该首先确认什么?",
+      "ground_truth": "确认网络连接正常（能否打开百度）",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如果 VPN 连接频繁断开，应该如何处理?",
+      "ground_truth": "检查网络是否稳定",
+      "evolution_type": "scenario"
+    },
+    {
+      "question": "如何检查账号密码是否正确?",
+      "ground_truth": "检查账号密码是否正确",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "在 VPN 连接后无法访问内网的情况下，我该如何操作?",
+      "ground_truth": "确认 VPN 状态为'已连接'",
+      "evolution_type": "scenario"
+    },
+    {
+      "question": "MFA 验证的有效期是多长时间?",
+      "ground_truth": "有效期 60 秒",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如果连接 VPN 后无法访问内网，我应该尝试什么?",
+      "ground_truth": "尝试断开后重新连接",
+      "evolution_type": "cross"
+    },
+    {
+      "question": "如何清除 Windows 系统的 DNS 缓存?",
+      "ground_truth": "使用 ipconfig /flushdns",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "在 VPN 连接频繁断开时，除了检查网络，还可以做什么?",
+      "ground_truth": "关闭其他占用大量带宽的应用",
+      "evolution_type": "cross"
+    },
+    {
+      "question": "公司提供哪些无线网络？",
+      "ground_truth": "公司提供以下无线网络: Company-Work, Company-Guest, Company-IoT",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如何连接到办公 WiFi (Company-Work)？",
+      "ground_truth": "在 WiFi 列表中选择 'Company-Work', 安全类型选择: WPA2-Enterprise, 用户名: 你的公司邮箱地址, 密码: 公司统一认证密码, 如提示证书验证，选择'信任'",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "连接后无法上网该怎么办？",
+      "ground_truth": "确认连接的是 Company-Work 而非 Company-Guest; 尝试忘记网络后重新连接; 确认密码未过期（密码 90 天强制更换）",
+      "evolution_type": "scenario"
+    },
+    {
+      "question": "访客网络能否访问内网？",
+      "ground_truth": "访客网络仅提供互联网访问，无法访问内网",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如果会议室 WiFi 信号差，我该如何处理？",
+      "ground_truth": "尝试重新连接; 如多个会议室均有问题，请提交工单报告",
+      "evolution_type": "scenario"
+    },
+    {
+      "question": "WiFi 密码是什么？",
+      "ground_truth": "办公 WiFi 使用个人公司账号登录，不是统一密码; 访客 WiFi 密码请联系前台获取，每周更换",
+      "evolution_type": "simple"
+    },
+    {
+      "question": "如果我使用 Company-Guest 网络但无互联网访问，该怎么解决？",
+      "ground_truth": "确认是否连接的是 Company-Guest 网络，因为该网络仅提供互联网访问",
+      "evolution_type": "scenario"
+    },
+    {
+      "question": "如何确保我连接到正确的办公 WiFi？",
+      "ground_truth": "确保选择 'Company-Work' 网络，而非 'Company-Guest'",
+      "evolution_type": "cross"
+    }
+  ]
+}

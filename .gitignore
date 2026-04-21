@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 环境变量（包含密钥，不要提交！）
+.env
+
+# 向量数据库（可重新生成）
+chroma_db/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 测试
+.pytest_cache/
+htmlcov/
+.coverage
+
+# 日志
+*.log
+
+# OAuth 凭证（包含敏感 token，不要提交！）
+credentials.json
+token.json
+
+# Claude Code 本地配置
+.claude/
+
+# 用户记忆（本地运行时数据）
+user_memory/
+
+# 日志目录
+logs/
